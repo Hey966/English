@@ -209,10 +209,10 @@ $('quit').addEventListener('click',()=>{if(!selectedCount()||window.confirm('返
 $('showAll').addEventListener('click',()=>{showAll=!showAll;$('showAll').textContent=showAll?'只顯示錯題':'顯示全部解析';renderReview();});
 function renderBank(){
  const keyword=$('bankSearch').value.trim().toLowerCase(),unit=$('bankFilter').value;
- const rows=bank.filter(r=>(unit==='all'||String(r.unit)===unit)&&(!keyword||[r.word,...r.meanings].join(' ').toLowerCase().includes(keyword)));
+ const rows=bank.filter(r=>(unit==='all'||String(r.unit)===unit)&&(!keyword||[r.word,...r.meanings].some(value=>value.toLowerCase().startsWith(keyword))));
  $('bankCount').textContent='顯示 '+rows.length+' / '+bank.length+' 筆';
  const fragment=document.createDocumentFragment();let seen=0;
- for(const r of rows){if(r.unit!==seen){seen=r.unit;fragment.append(el('h2','bank-section-heading','UNIT '+seen));}
+ for(const r of rows){if(!keyword&&r.unit!==seen){seen=r.unit;fragment.append(el('h2','bank-section-heading','UNIT '+seen));}
   const row=el('div','bank-list-row');const left=el('div');left.append(el('strong','',r.word),el('small','',r.pos));row.append(left,el('div','',r.meanings.join('；')));fragment.append(row);
  }$('bankList').replaceChildren(fragment);
 }

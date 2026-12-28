@@ -14,24 +14,13 @@
 .translation{color:#4b6975;line-height:1.6;font-weight:400;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}.question-translation{display:block;padding:12px 14px;background:#eef4f6;border-radius:10px;margin:12px 0 0;border-left:3px solid #79a9b2}.choice-translation{display:block;margin:4px 0 0;color:#57737c;font-size:14px;font-weight:450;line-height:1.5}.correct-choice .choice-translation{color:#17644a}.translation-switch{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;margin-top:14px}.review-options{list-style:none;padding:0;margin:12px 0;display:grid;gap:6px}.review-options li{padding:8px 11px;border:1px solid var(--line);border-radius:8px;line-height:1.5}.review-options li.correct-choice{background:#e8f6ef;border-color:#9bceba;color:#176044;font-weight:700}.review-options li.selected-wrong{background:#fff2f1;border-color:#e9bbba}.review-options .choice-translation{margin-top:2px}
 
 
-.gate{max-width:440px;margin:8vh auto}.gate h1{font-size:30px}.gate form{display:grid;gap:13px;margin-top:24px}.gate input{width:100%;min-height:47px;border-radius:10px;border:1px solid var(--line);padding:12px;font-size:20px;letter-spacing:.15em}.gate .status:empty,.status:empty{display:none}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.group input[type=radio]{accent-color:var(--accent)}.question{font-size:clamp(26px,6vw,38px);line-height:1.35}.question:focus{outline:none}.option{width:100%;text-align:left;color:var(--ink);background:#fff}.option.selected{background:#eaf6f5;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.option.correct-choice{background:#e5f5ee;border-color:#18845e;box-shadow:inset 0 0 0 1px #18845e;color:#176044}.option.selected-wrong{background:#fff2f1;border-color:#bb4d46;box-shadow:inset 0 0 0 1px #bb4d46;color:#a83530}.option:disabled{opacity:1;cursor:default}.feedback{margin-top:16px;padding:14px;border-radius:12px;line-height:1.65;border:1px solid #9bceba;background:#e8f6ef;color:#176044}.feedback.bad{border-color:#e9bbba;background:#fff2f1;color:#a83530}.feedback p{margin:4px 0 0;color:var(--ink);font-size:15px}.qnum.mark-wrong{color:#a83530;background:#fff2f1;border-color:#e9bbba}.qnum.mark-good{color:#176044;background:#e8f6ef;border-color:#9bceba}.bank-list-row{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.bank-list-row:last-child{border-bottom:0}.bank-list-row strong{font-size:18px}.bank-list-row small{display:block;color:var(--muted);margin-top:3px}.answer-card .option-review{font-size:14px;color:var(--muted)}.answer-card h3{overflow-wrap:anywhere}.review-options li{overflow-wrap:anywhere}.question-panel{margin-top:0}@media(max-width:560px){.mode-grid{grid-template-columns:1fr}.bank-list-row{grid-template-columns:minmax(90px,1fr) minmax(0,1.5fr)}.gate{margin:4vh auto}}
+.status:empty{display:none}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.group input[type=radio]{accent-color:var(--accent)}.question{font-size:clamp(26px,6vw,38px);line-height:1.35}.question:focus{outline:none}.option{width:100%;text-align:left;color:var(--ink);background:#fff}.option.selected{background:#eaf6f5;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.option.correct-choice{background:#e5f5ee;border-color:#18845e;box-shadow:inset 0 0 0 1px #18845e;color:#176044}.option.selected-wrong{background:#fff2f1;border-color:#bb4d46;box-shadow:inset 0 0 0 1px #bb4d46;color:#a83530}.option:disabled{opacity:1;cursor:default}.feedback{margin-top:16px;padding:14px;border-radius:12px;line-height:1.65;border:1px solid #9bceba;background:#e8f6ef;color:#176044}.feedback.bad{border-color:#e9bbba;background:#fff2f1;color:#a83530}.feedback p{margin:4px 0 0;color:var(--ink);font-size:15px}.qnum.mark-wrong{color:#a83530;background:#fff2f1;border-color:#e9bbba}.qnum.mark-good{color:#176044;background:#e8f6ef;border-color:#9bceba}.bank-list-row{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.bank-list-row:last-child{border-bottom:0}.bank-list-row strong{font-size:18px}.bank-list-row small{display:block;color:var(--muted);margin-top:3px}.answer-card .option-review{font-size:14px;color:var(--muted)}.answer-card h3{overflow-wrap:anywhere}.review-options li{overflow-wrap:anywhere}.question-panel{margin-top:0}@media(max-width:560px){.mode-grid{grid-template-columns:1fr}.bank-list-row{grid-template-columns:minmax(90px,1fr) minmax(0,1.5fr)}}
 </style>
 </head>
 <body>
 <header><strong>二技英文</strong><a href="./index.html">返回原練習卷</a></header>
 <main>
-<section id="gate">
-  <div class="panel gate">
-    <h1>私人單字練習</h1><p class="muted">請輸入密碼以進入練習。</p>
-    <form id="unlockForm">
-      <label for="pin">密碼</label>
-      <input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="5" required aria-describedby="gateError">
-      <p class="status" id="gateError" role="alert"></p>
-      <button class="btn primary" id="unlock" type="submit">進入測驗</button>
-    </form>
-  </div>
-</section>
-<div id="app" hidden>
+<div id="app">
 <section id="setup">
   <h1>UNIT 5–8 單字測驗</h1><p class="muted">共 400 題 · 每次隨機抽題、翻譯方向與答案位置</p>
   <div class="panel">
@@ -231,16 +220,6 @@ function openBank(from){bankBack=from;stage('bankView');renderBank();}
 $('openBank').addEventListener('click',()=>openBank('setup'));$('resultBank').addEventListener('click',()=>openBank('result'));
 $('closeBank').addEventListener('click',()=>stage(bankBack));$('bankSearch').addEventListener('input',renderBank);$('bankFilter').addEventListener('change',renderBank);
 updateAvailable();
-// This is a convenience PIN gate for a static page, not server authentication.
-$('unlockForm').addEventListener('submit',async e=>{
- e.preventDefault();const value=$('pin').value;$('unlock').disabled=true;
- try{
-  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),x=>x.toString(16).padStart(2,'0')).join('');
-  if(digest!=='b22d79c06531cfaeb5a3416affef2ebc8ca1cbb767ec441104c3dd388b09b313'){$('gateError').textContent='密碼錯誤，請重新輸入。';$('pin').value='';$('pin').focus();return;}
-  $('pin').value='';$('gateError').textContent='';$('gate').hidden=true;$('app').hidden=false;stage('setup');
- }catch(err){$('gateError').textContent='無法驗證密碼，請透過 HTTPS 網頁開啟。';}
- finally{$('unlock').disabled=false;}
-});
 
 </script>
 </body>

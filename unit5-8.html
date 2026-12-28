@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#172d42">
+<title>二技英文｜UNIT 5–8 單字測驗</title>
+<style>
+
+:root{font-family:system-ui,-apple-system,"Noto Sans TC",sans-serif;color:#182e43;background:#f4f6f8;--ink:#182e43;--accent:#176f78;--line:#d8e2e6;--muted:#59717f;--white:#fff;font-size:16px}*{box-sizing:border-box}body{margin:0}button,input,select{font:inherit}button:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid #e6a83e;outline-offset:3px}button{cursor:pointer}button:disabled{opacity:.46;cursor:not-allowed}header{background:#172d42;color:white;padding:18px max(18px,calc((100vw - 900px)/2));display:flex;align-items:center;justify-content:space-between;gap:12px}header a{color:#d6ebeb;font-size:14px;text-decoration:none}header strong{font-size:17px;letter-spacing:.08em}main{max-width:900px;margin:auto;padding:30px 18px 45px}h1{font-size:clamp(27px,5vw,43px);line-height:1.23;margin:0 0 8px;letter-spacing:-.035em}h2{font-size:24px;margin:0;margin-bottom:12px}h3{margin:0 0 10px;font-size:18px}p{line-height:1.65;margin:0 0 12px}.muted{color:var(--muted)}.panel{background:white;border:1px solid var(--line);border-radius:20px;padding:clamp(17px,4vw,30px);margin:22px 0;box-shadow:0 6px 22px #233c4b08}.group-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.group{border:1px solid var(--line);display:flex;align-items:center;gap:10px;padding:16px 12px;border-radius:12px;cursor:pointer}.group:has(input:checked){background:#eef8f8;border-color:#76aeb1}.group input{accent-color:var(--accent);width:18px;height:18px;flex:none}.group span{flex:1;font-weight:650}.group small{color:var(--muted);display:block;font-weight:400;margin-top:4px}.settings{display:flex;flex-wrap:wrap;align-items:center;gap:14px 22px;margin:22px 0}.settings label{display:flex;align-items:center;gap:8px}.settings input[type=number]{width:90px;border:1px solid var(--line);border-radius:10px;padding:11px;background:#fff;color:var(--ink)}input[type=checkbox]{accent-color:var(--accent)}.actions{display:flex;gap:10px;flex-wrap:wrap;align-items:center}.btn{border:1px solid var(--line);border-radius:11px;background:#fff;color:var(--ink);font-weight:700;min-height:47px;padding:11px 18px;display:inline-flex;align-items:center;justify-content:center;text-decoration:none}.btn.primary{background:var(--accent);color:#fff;border-color:var(--accent)}.btn.secondary{background:#ecf3f3;border-color:#d4e5e5;color:#205a60}.btn.danger{color:#a83530}.progress{height:9px;border-radius:10px;background:#e2eaec;overflow:hidden;margin:14px 0 18px}.progress>div{background:var(--accent);height:100%;transition:width .2s}.progress-label{display:flex;justify-content:space-between;gap:10px;align-items:center;font-weight:700}.question-meta{font-size:14px;color:var(--muted);margin-bottom:13px}.question{font-size:clamp(20px,4vw,26px);line-height:1.5;white-space:pre-wrap;font-weight:650;overflow-wrap:anywhere}.options{display:grid;gap:10px;margin-top:22px}.option{display:flex;align-items:center;gap:13px;min-height:58px;border:1px solid var(--line);border-radius:12px;padding:12px 14px;cursor:pointer;font-size:18px;line-height:1.42;overflow-wrap:anywhere}.option:has(input:checked){background:#eaf6f5;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.option input{accent-color:var(--accent);width:18px;height:18px;flex:none}.letter{font-weight:700;color:#52717c;width:20px;flex:none}.option .label-text{flex:1}.nav{display:flex;justify-content:space-between;gap:8px;margin-top:22px}.nav .btn{flex:1}.question-map{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:7px;margin:12px 0 18px}.qnum{background:#fff;border:1px solid var(--line);border-radius:9px;min-height:42px;font-weight:650;color:#49606e}.qnum.done{background:#d9efed;color:#176f78;border-color:#accccb}.qnum.active{border:2px solid #176f78;color:#174b4e}.results{display:grid;grid-template-columns:repeat(3,1fr);gap:9px;margin:18px 0}.metric{background:#f1f5f5;border-radius:12px;padding:14px 9px;text-align:center}.metric strong{display:block;font-size:32px;color:var(--accent);line-height:1.3}.metric small{color:var(--muted)}.answer-card{border:1px solid var(--line);border-left:4px solid #a83530;border-radius:12px;padding:16px;margin:12px 0}.answer-card.correct{border-left-color:#18845e}.answer-card p{white-space:pre-wrap;margin:7px 0}.answer-card .good{color:#13764f;font-weight:700}.answer-card .bad{color:#a83530;font-weight:700}.status{min-height:1.5em;color:#a83530;font-weight:600}.tag{display:inline-block;border-radius:6px;background:#e9eff1;padding:3px 8px;font-size:12px;color:#526c77}.completion{background:#e5f5ee;color:#176044;padding:14px;border-radius:10px;margin:14px 0;font-weight:650}footer{text-align:center;color:#667c87;font-size:13px;padding:16px}.hidden,[hidden]{display:none!important}@media(max-width:560px){header{padding:15px 18px}main{padding-top:22px}.group-grid{grid-template-columns:1fr}.settings{align-items:flex-start;flex-direction:column}.actions .primary{flex:1}.option{font-size:16px}.results .metric strong{font-size:26px}.panel{border-radius:15px}.nav .btn{padding:9px 5px}.question-map{grid-template-columns:repeat(auto-fill,minmax(37px,1fr))}}@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.bank-toolbar{display:flex;flex-wrap:wrap;gap:12px;align-items:end;margin:18px 0}.bank-toolbar label{display:grid;gap:6px;font-size:14px;font-weight:650;color:var(--muted)}.bank-search{flex:2;min-width:180px}.bank-filter{flex:1;min-width:160px}.bank-toolbar input[type=search],.bank-toolbar select{width:100%;min-height:46px;padding:10px 12px;border:1px solid var(--line);border-radius:10px;color:var(--ink);background:#fff}.bank-switch{display:flex!important;align-items:center;grid-auto-flow:column;gap:8px!important;margin-bottom:12px}.bank-heading{display:flex;justify-content:space-between;align-items:center;gap:8px;margin:0 0 12px}.bank-card{background:#fff;border:1px solid var(--line);border-radius:15px;margin:12px 0;padding:clamp(14px,3vw,22px)}.bank-card h3{white-space:pre-wrap;line-height:1.55;font-size:19px;margin-top:10px;overflow-wrap:anywhere}.bank-choices{list-style:none;padding:0;margin:12px 0;display:grid;gap:6px}.bank-choices li{border:1px solid #e1e8eb;border-radius:9px;padding:9px 12px;line-height:1.5;overflow-wrap:anywhere}.bank-choices li.correct-choice{border-color:#9bceba;background:#e8f6ef;color:#176044;font-weight:700}.bank-answer{background:#f0f6f5;border-radius:9px;padding:10px 12px;font-size:15px;line-height:1.6}.bank-answer strong{color:#176044}.bank-answer p{margin:3px 0 0}.bank-section-heading{margin:27px 0 6px;font-size:20px}.empty-bank{text-align:center;color:var(--muted);padding:24px}.bank-title-row{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}@media(max-width:560px){.bank-toolbar{display:grid;grid-template-columns:1fr}.bank-switch{justify-content:start;margin:2px 0}.bank-card h3{font-size:17px}.bank-search,.bank-filter{min-width:0}}
+
+.translation{color:#4b6975;line-height:1.6;font-weight:400;font-size:15px;white-space:pre-wrap;overflow-wrap:anywhere}.question-translation{display:block;padding:12px 14px;background:#eef4f6;border-radius:10px;margin:12px 0 0;border-left:3px solid #79a9b2}.choice-translation{display:block;margin:4px 0 0;color:#57737c;font-size:14px;font-weight:450;line-height:1.5}.correct-choice .choice-translation{color:#17644a}.translation-switch{display:flex;align-items:center;gap:8px;color:var(--muted);font-size:14px;margin-top:14px}.review-options{list-style:none;padding:0;margin:12px 0;display:grid;gap:6px}.review-options li{padding:8px 11px;border:1px solid var(--line);border-radius:8px;line-height:1.5}.review-options li.correct-choice{background:#e8f6ef;border-color:#9bceba;color:#176044;font-weight:700}.review-options li.selected-wrong{background:#fff2f1;border-color:#e9bbba}.review-options .choice-translation{margin-top:2px}
+
+
+.gate{max-width:440px;margin:8vh auto}.gate h1{font-size:30px}.gate form{display:grid;gap:13px;margin-top:24px}.gate input{width:100%;min-height:47px;border-radius:10px;border:1px solid var(--line);padding:12px;font-size:20px;letter-spacing:.15em}.gate .status:empty,.status:empty{display:none}.mode-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px}.group input[type=radio]{accent-color:var(--accent)}.question{font-size:clamp(26px,6vw,38px);line-height:1.35}.question:focus{outline:none}.option{width:100%;text-align:left;color:var(--ink);background:#fff}.option.selected{background:#eaf6f5;border-color:var(--accent);box-shadow:inset 0 0 0 1px var(--accent)}.option.correct-choice{background:#e5f5ee;border-color:#18845e;box-shadow:inset 0 0 0 1px #18845e;color:#176044}.option.selected-wrong{background:#fff2f1;border-color:#bb4d46;box-shadow:inset 0 0 0 1px #bb4d46;color:#a83530}.option:disabled{opacity:1;cursor:default}.feedback{margin-top:16px;padding:14px;border-radius:12px;line-height:1.65;border:1px solid #9bceba;background:#e8f6ef;color:#176044}.feedback.bad{border-color:#e9bbba;background:#fff2f1;color:#a83530}.feedback p{margin:4px 0 0;color:var(--ink);font-size:15px}.qnum.mark-wrong{color:#a83530;background:#fff2f1;border-color:#e9bbba}.qnum.mark-good{color:#176044;background:#e8f6ef;border-color:#9bceba}.bank-list-row{display:grid;grid-template-columns:minmax(100px,1fr) minmax(0,2fr);gap:12px;align-items:center;padding:12px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}.bank-list-row:last-child{border-bottom:0}.bank-list-row strong{font-size:18px}.bank-list-row small{display:block;color:var(--muted);margin-top:3px}.answer-card .option-review{font-size:14px;color:var(--muted)}.answer-card h3{overflow-wrap:anywhere}.review-options li{overflow-wrap:anywhere}.question-panel{margin-top:0}@media(max-width:560px){.mode-grid{grid-template-columns:1fr}.bank-list-row{grid-template-columns:minmax(90px,1fr) minmax(0,1.5fr)}.gate{margin:4vh auto}}
+</style>
+</head>
+<body>
+<header><strong>二技英文</strong><a href="./index.html">返回原練習卷</a></header>
+<main>
+<section id="gate">
+  <div class="panel gate">
+    <h1>私人單字練習</h1><p class="muted">請輸入密碼以進入練習。</p>
+    <form id="unlockForm">
+      <label for="pin">密碼</label>
+      <input id="pin" type="password" inputmode="numeric" autocomplete="off" maxlength="5" required aria-describedby="gateError">
+      <p class="status" id="gateError" role="alert"></p>
+      <button class="btn primary" id="unlock" type="submit">進入測驗</button>
+    </form>
+  </div>
+</section>
+<div id="app" hidden>
+<section id="setup">
+  <h1>UNIT 5–8 單字測驗</h1><p class="muted">共 400 題 · 每次隨機抽題、翻譯方向與答案位置</p>
+  <div class="panel">
+    <h2>選擇練習範圍</h2><div id="groups" class="group-grid"></div>
+    <div class="settings"><label>題數 <input id="count" type="number" min="1" max="400" value="50" inputmode="numeric"></label><button id="all" class="btn secondary" type="button">全部題數</button><span id="available" class="muted" aria-live="polite"></span></div>
+    <h3>對答案方式</h3>
+    <div class="mode-grid"><label class="group"><input type="radio" name="mode" value="end" checked><span>做完再對答案<small>可回到上一題修改答案</small></span></label><label class="group"><input type="radio" name="mode" value="instant"><span>一題一題對<small>選完立即顯示正確答案</small></span></label></div>
+    <p class="status" id="setupError" role="alert"></p>
+    <div class="actions"><button id="start" class="btn primary" type="button">開始練習</button><button id="openBank" class="btn secondary" type="button">查看單字表</button></div>
+  </div>
+</section>
+<section id="quiz" hidden>
+  <div class="progress-label"><span id="roundLabel"></span><span id="progressLabel"></span></div>
+  <div class="progress" id="progress" role="progressbar" aria-label="作答進度" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"><div id="progressBar"></div></div>
+  <div class="panel question-panel">
+    <div class="question-meta" id="questionMeta"></div>
+    <div class="question" id="questionText" tabindex="-1"></div>
+    <div class="options" id="options"></div>
+    <div id="feedback" class="feedback" role="status" aria-live="polite" hidden></div>
+    <div class="nav"><button id="prev" class="btn" type="button">上一題</button><button id="next" class="btn primary" type="button">下一題</button></div>
+  </div>
+  <div class="panel">
+    <h3>作答卡</h3><div class="question-map" id="map"></div>
+    <p class="status" id="quizError" role="alert"></p>
+    <div class="actions"><button id="submit" class="btn primary" type="button">交卷計分</button><button id="quit" class="btn" type="button">返回設定</button></div>
+  </div>
+</section>
+<section id="result" hidden>
+  <h1>練習結果</h1><p id="resultSubtitle" class="muted"></p>
+  <div class="results"><div class="metric"><strong id="score"></strong><small>分數</small></div><div class="metric"><strong id="correctCount"></strong><small>答對</small></div><div class="metric"><strong id="wrongCount"></strong><small>錯題／未答</small></div></div>
+  <div id="complete" class="completion" hidden>本輪全部答對！</div>
+  <div class="actions"><button id="retry" class="btn primary" type="button">複習錯題</button><button id="newQuiz" class="btn" type="button">重新設定</button><button id="showAll" class="btn secondary" type="button">顯示全部解析</button><button id="resultBank" class="btn secondary" type="button">查看單字表</button></div>
+  <div class="panel"><h2 id="reviewTitle">錯題解析</h2><div id="reviews"></div></div>
+</section>
+<section id="bankView" hidden>
+  <div class="progress-label"><h1>單字表</h1><button id="closeBank" class="btn" type="button">返回</button></div>
+  <div class="panel">
+    <div class="bank-toolbar"><label class="bank-search">搜尋中英文<input id="bankSearch" type="search" placeholder="輸入關鍵字" autocomplete="off"></label><label class="bank-filter">單元<select id="bankFilter"><option value="all">全部 UNIT</option><option value="5">UNIT 5</option><option value="6">UNIT 6</option><option value="7">UNIT 7</option><option value="8">UNIT 8</option></select></label></div>
+    <p id="bankCount" class="muted" aria-live="polite"></p><div id="bankList"></div>
+  </div>
+</section>
+</div>
+</main>
+<footer>二技英文練習 · UNIT 5–8</footer>
+<script>
+'use strict';
+// Rows are [unit, English, part of speech, meanings]. Part of speech is
+// used for matching distractors, never as a question or answer.
+const RAW=[[5,"admit","v",["承認","允許入場"]],[5,"argue","v",["爭論","吵架"]],[5,"bag","n",["袋子"]],[5,"bag","v",["裝入袋中","獲得"]],[5,"beer","n",["啤酒"]],[5,"blame","n",["責怪"]],[5,"blame","v",["責備","指責"]],[5,"blind","adj",["瞎的"]],[5,"blind","v",["使瞎","視而不見"]],[5,"brand","n",["品牌"]],[5,"brand","v",["打烙印","使銘記"]],[5,"crew","n",["全體船員","機員","一組(工作人員)"]],[5,"draft","n",["草稿"]],[5,"drama","n",["戲劇"]],[5,"drove","v",["驅使","推動"]],[5,"dumb","adj",["啞的","沉默寡言的"]],[5,"empty","adj",["空的"]],[5,"empty","v",["使…空"]],[5,"enter","v",["進入"]],[5,"exit","n",["出口","退場"]],[5,"fate","n",["命運"]],[5,"fault","n",["缺點錯誤","過失"]],[5,"fill","n",["充分","一杯的量"]],[5,"fill","v",["充滿"]],[5,"fit","adj",["適合的","健康的"]],[5,"fit","n",["(情緒的)突發","衝動"]],[5,"fit","v",["適合","與...相稱"]],[5,"flag","n",["旗子"]],[5,"flag","v",["懸旗於…","(用旗、手臂等)發信號使車停下"]],[5,"fluid","adj",["流體的","流動的","不定的"]],[5,"fluid","n",["流體"]],[5,"fly","n",["蒼蠅"]],[5,"fly","v",["飛行"]],[5,"gap","n",["裂縫","縫隙","隔閡"]],[5,"gray","adj",["灰色的"]],[5,"gray","n",["灰色"]],[5,"gray","v",["使變灰色"]],[5,"guard","n",["守衛","警衛"]],[5,"guard","v",["看守"]],[5,"guest","n",["客人","來賓"]],[5,"habit","n",["習慣"]],[5,"humor","n",["幽默感"]],[5,"humor","v",["迎合","遷就"]],[5,"ill","adj",["生病的"]],[5,"ill","adv",["不正當地","壞地"]],[5,"ill","n",["災難","不幸"]],[5,"inner","adj",["內部的"]],[5,"inner","n",["內部","裡面"]],[5,"iron","n",["鐵"]],[5,"iron","v",["燙平"]],[5,"jail","n",["監獄"]],[5,"jail","v",["拘留","關進監獄"]],[5,"label","n",["標籤"]],[5,"lay","v",["放下","下蛋"]],[5,"lie","n",["謊言"]],[5,"lie","v",["說謊"]],[5,"limit","n",["限制"]],[5,"limit","v",["限制"]],[5,"loan","v",["借貸"]],[5,"metal","adj",["金屬的"]],[5,"metal","n",["金屬"]],[5,"metal","v",["覆蓋金屬","使金屬化"]],[5,"miss","n",["小姐"]],[5,"miss","v",["未擊中","未趕上","想念"]],[5,"mood","n",["心情"]],[5,"opera","n",["歌劇"]],[5,"outer","adj",["外面的","遠離的"]],[5,"pace","n",["步伐","步調"]],[5,"plain","adj",["簡單的","容易的"]],[5,"plain","n",["平原"]],[5,"print","v",["列印","印刷","用印刷體寫"]],[5,"raw","adj",["生的","原始的","無經驗的"]],[5,"raw","n",["生的食物","未加工的材料"]],[5,"rent","n",["房租","租金"]],[5,"ride","n",["騎","乘"]],[5,"ride","v",["騎馬","乘車"]],[5,"row","n",["排","列"]],[5,"row","v",["划(船)"]],[5,"sand","n",["沙子"]],[5,"sand","v",["用砂紙磨光","撒沙"]],[5,"sauce","n",["醬料","增添趣味的事物"]],[5,"sauce","v",["調味","增添趣味"]],[5,"scary","adj",["令人害怕的"]],[5,"seek","v",["尋找"]],[5,"storm","n",["暴風雨","騷動","動亂"]],[5,"tip","n",["小費","秘訣(竅門)","尖端"]],[5,"tip","v",["給小費"]],[5,"topic","n",["主題","題目"]],[5,"touch","n",["接觸"]],[5,"touch","v",["接觸","感動"]],[5,"treat","n",["招待","款待"]],[5,"treat","v",["治療","對待","看待"]],[5,"trim","adj",["整潔的","(身材)勻稱的"]],[5,"trust","n",["信賴","託付"]],[5,"trust","v",["信任","信賴"]],[5,"waste","adj",["廢棄的","無用的"]],[5,"waste","n",["浪費","廢棄物"]],[5,"waste","v",["浪費"]],[5,"wing","n",["翅膀","機翼"]],[5,"zone","n",["地區"]],[6,"alike","adj",["相像的"]],[6,"armor","n",["裝甲"]],[6,"armor","v",["裝甲"]],[6,"arrow","n",["箭"]],[6,"at least","pp",["至少","最低限度"]],[6,"award","n",["獎品","獎金"]],[6,"award","v",["授與","頒發","獲得"]],[6,"back up","vp",["支持"]],[6,"blanket","n",["毯子"]],[6,"bored","adj",["感到無聊的"]],[6,"brave","adj",["勇敢的","英勇的"]],[6,"brave","v",["勇敢面對","冒"]],[6,"break into","vp",["闖入"]],[6,"bring about","vp",["導致","引起"]],[6,"calm","adj",["平靜的"]],[6,"calm","n",["平靜","鎮定"]],[6,"calm","v",["鎮靜","沈著"]],[6,"calm down","vp",["冷靜下來"]],[6,"century","n",["世紀","一百年"]],[6,"certain","adj",["確定的","可靠的"]],[6,"chalk","n",["粉筆"]],[6,"character","n",["角色","性格"]],[6,"clerk","n",["職員"]],[6,"cloudy","adj",["多雲的"]],[6,"come up with","vp",["想出","提出"]],[6,"complete","adj",["完美無缺的","完全的"]],[6,"complete","v",["完成"]],[6,"consider","v",["考慮","細想"]],[6,"convenient","adj",["方便的","便利的"]],[6,"corps","n",["軍團"]],[6,"delicious","adj",["美味可口的"]],[6,"due to","pp",["由於","應歸於"]],[6,"earn","v",["賺得","掙得"]],[6,"effort","n",["努力","盡力"]],[6,"elect","adj",["當選的","被選定的"]],[6,"elect","n",["當選者","特權階層"]],[6,"elect","v",["選舉","推選"]],[6,"energy","n",["活力","能源"]],[6,"exercise","n",["運動"]],[6,"experience","n",["經驗","體驗"]],[6,"experience","v",["體驗","經歷"]],[6,"foggy","adj",["有霧的"]],[6,"former","adj",["以前的","前任的"]],[6,"from now on","pp",["今後","從現在起"]],[6,"from time to time","pp",["時常","有時"]],[6,"glove","n",["手套"]],[6,"go straight ahead","vp",["直走"]],[6,"government","n",["政府"]],[6,"hire","n",["租借"]],[6,"hire","v",["雇用"]],[6,"humid","adj",["潮濕的"]],[6,"increase","v",["增加","增強"]],[6,"information","n",["資訊","情報","知識"]],[6,"keep an eye on","vp",["留意"]],[6,"knowledge","n",["知識","學問"]],[6,"look forward to","vp",["期望"]],[6,"make up","vp",["編造","補足"]],[6,"method","n",["方法","辦法"]],[6,"navy","n",["海軍"]],[6,"necessary","adj",["必要的"]],[6,"neighbor","n",["鄰居"]],[6,"patient","adj",["有耐心的"]],[6,"patient","n",["病人"]],[6,"period","adj",["某一時期的","時代的"]],[6,"period","n",["時期","期間"]],[6,"pet","adj",["寵愛的","得意的"]],[6,"pet","n",["寵物"]],[6,"pet","v",["寵愛","撫摸"]],[6,"polite","adj",["有禮貌的"]],[6,"pollute","v",["污染"]],[6,"population","n",["人口"]],[6,"positive","adj",["正面的","積極的"]],[6,"practice","v",["練習"]],[6,"production","n",["生產","製作"]],[6,"put out","vp",["熄滅","澆熄"]],[6,"rank","n",["等級"]],[6,"recorder","n",["記錄器","錄音機"]],[6,"restaurant","n",["餐館"]],[6,"result in","vp",["引起","結果是","導致"]],[6,"review","v",["檢討","複習"]],[6,"rifle","n",["步槍"]],[6,"rush","n",["衝","蜂擁而至"]],[6,"rush","v",["倉促","急於"]],[6,"sentence","n",["句子"]],[6,"shell","n",["彈"]],[6,"shoot","v",["射擊","開槍"]],[6,"squad","n",["班","小隊"]],[6,"squad","v",["組隊","編班"]],[6,"stand for","vp",["代表"]],[6,"steam","adj",["蒸汽的","熱氣的"]],[6,"steam","n",["水蒸氣"]],[6,"steam","v",["冒著蒸汽","蒸"]],[6,"stick around","vp",["逗留"]],[6,"support","n",["支持","支撐"]],[6,"support","v",["支撐","支持"]],[6,"sweater","n",["毛線衣"]],[6,"take off","vp",["離開","起飛","下班"]],[6,"take part in","vp",["參加","加入"]],[6,"take place","vp",["發生","舉行"]],[6,"vacation","n",["假期"]],[7,"aim","n",["目標","目的"]],[7,"aim","v",["瞄準","志在…"]],[7,"bare","adj",["裸的"]],[7,"bare","v",["使赤裸","揭露"]],[7,"bent","adj",["彎曲的","專心於"]],[7,"bent","n",["傾向","愛好"]],[7,"blond","adj",["金髮的"]],[7,"blond","n",["金髮的人"]],[7,"burn","v",["燃燒"]],[7,"clue","n",["線索"]],[7,"cord","n",["繩","電線","肌腱"]],[7,"deny","v",["否認","拒絕"]],[7,"dual","adj",["雙重的"]],[7,"dual","n",["雙重性","對應物"]],[7,"dust","n",["灰塵"]],[7,"ease","n",["安心","輕鬆"]],[7,"ease","v",["放鬆","減輕(疼痛；緊張)"]],[7,"enemy","adj",["敵對的","不友好的"]],[7,"enemy","n",["敵人"]],[7,"fame","n",["名聲"]],[7,"fight","v",["打架","奮鬥"]],[7,"flash","n",["閃光","瞬間"]],[7,"flash","v",["閃光","突然浮現"]],[7,"fleet","adj",["飛快的"]],[7,"fleet","n",["艦隊"]],[7,"flood","n",["洪水","大量"]],[7,"flood","v",["淹水","使充滿","湧進"]],[7,"front","n",["前面","正面"]],[7,"gear","n",["排檔","齒輪","裝置"]],[7,"gear","v",["使驅動","裝上齒輪"]],[7,"grab","v",["抓住","奪取","匆匆地取用(食物)"]],[7,"grant","v",["給予","承認正確"]],[7,"grill","n",["烤肉架","烤肉"]],[7,"grip","n",["抓緊","支配"]],[7,"grip","v",["抓牢","吸引"]],[7,"gym","n",["體育館"]],[7,"hint","v",["給提示","暗示"]],[7,"honor","n",["名譽","榮譽","高尚品德"]],[7,"honor","v",["尊敬","給與榮譽"]],[7,"hook","n",["掛鉤"]],[7,"hug","v",["擁抱"]],[7,"keen","adj",["銳利的","激烈的","熱心的","敏銳的"]],[7,"lab","n",["實驗室"]],[7,"lap","n",["坐著時膝部及大腿部分"]],[7,"lap","v",["重疊","包裹"]],[7,"lazy","adj",["懶惰的"]],[7,"leap","v",["跳躍"]],[7,"lens","n",["透鏡"]],[7,"lens","v",["給…裝鏡片","用鏡頭拍攝"]],[7,"load","v",["把貨物裝上…","裝子彈"]],[7,"loyal","adj",["忠實的","忠誠的"]],[7,"mob","n",["暴民","烏合之眾"]],[7,"monk","n",["修道士","僧侶"]],[7,"nap","n",["小睡","打盹"]],[7,"nap","v",["小睡","打盹"]],[7,"neat","adj",["整齊的","(口語)很棒的"]],[7,"oval","adj",["橢圓"]],[7,"paint","n",["油漆","顏料"]],[7,"paint","v",["塗上顏色","油漆","作畫"]],[7,"peace","n",["和平","和睦"]],[7,"peace","v",["安撫","平靜"]],[7,"peer","n",["同儕"]],[7,"piano","n",["鋼琴"]],[7,"pill","n",["藥丸"]],[7,"pill","v",["使結成藥丸","去球"]],[7,"pipe","n",["管子"]],[7,"pipe","v",["用管子輸送","吹笛子"]],[7,"pity","n",["遺憾","同情","憐憫","令人惋惜的事"]],[7,"pulse","n",["脈搏"]],[7,"pulse","v",["搏動"]],[7,"pump","n",["幫浦(抽水裝置)"]],[7,"pump","v",["抽取","灌注"]],[7,"quit","adj",["自由的","擺脫的"]],[7,"quit","v",["放棄","退出"]],[7,"radar","n",["雷達"]],[7,"rage","n",["憤怒","激烈"]],[7,"rear","adj",["後面的"]],[7,"rear","n",["後面"]],[7,"rear","v",["撫養","飼養"]],[7,"rely","v",["依靠","信賴"]],[7,"rid","v",["去除"]],[7,"roll","n",["滾動","一卷"]],[7,"roll","v",["滾動","打滾"]],[7,"ruin","v",["毀壞"]],[7,"salad","n",["沙拉"]],[7,"sin","n",["罪惡","違背"]],[7,"skill","n",["技術","技能","技巧"]],[7,"skip","v",["蹦跳","略過"]],[7,"spy","v",["監視","偵察","發現"]],[7,"staff","n",["職員"]],[7,"steal","n",["便宜貨","偷竊行為"]],[7,"steal","v",["偷竊"]],[7,"tear","n",["撕裂","眼淚"]],[7,"tear","v",["撕開","撕裂","拆掉"]],[7,"tide","n",["潮汐","潮水"]],[7,"urge","n",["衝動"]],[7,"urge","v",["力勸","強烈要求"]],[7,"visa","n",["簽證"]],[7,"visa","v",["辦理簽證","給予簽證"]],[7,"wound","v",["受傷"]],[8,"active","adj",["活潑的","主動的"]],[8,"advice","n",["忠告","建議"]],[8,"alert","adj",["警覺的","機靈的"]],[8,"alert","n",["警戒期","警報"]],[8,"bait","n",["誘餌","圈套"]],[8,"bald","adj",["沒有毛髮的","禿頭的"]],[8,"beard","n",["鬍鬚"]],[8,"beard","v",["使長鬍鬚","公開反對"]],[8,"bend","n",["彎曲"]],[8,"bend","v",["使彎曲"]],[8,"blunt","adj",["鈍的","直率的"]],[8,"bolt","n",["螺栓","門閂","閃電"]],[8,"bolt","v",["拴住","急逃","囫圇吞嚥"]],[8,"bury","v",["埋葬","掩住"]],[8,"cadet","n",["學生"]],[8,"channel","n",["頻道","海峽"]],[8,"charge","n",["貨款","帳單"]],[8,"charge","v",["指控","充電","刷(卡)"]],[8,"comment","n",["評論"]],[8,"comment","v",["發表意見"]],[8,"create","v",["創造","創作"]],[8,"cue","n",["提示"]],[8,"deaf","adj",["聾的"]],[8,"dig","v",["掘(土)","挖(洞)"]],[8,"dim","adj",["昏暗的","模糊不清的"]],[8,"drain","n",["下水道","消耗體力"]],[8,"drain","v",["排出","使乾","消耗體力"]],[8,"drum","n",["鼓"]],[8,"drum","v",["打鼓"]],[8,"dug","v",["挖掘(dig的過去式)"]],[8,"envy","v",["嫉妒"]],[8,"expect","v",["期望"]],[8,"explain","v",["解釋","說明"]],[8,"faint","adj",["微弱的","模糊的"]],[8,"faint","n",["微弱的","感覺暈眩的"]],[8,"faint","v",["暈倒"]],[8,"flu","n",["流行性感冒"]],[8,"gaze","n",["凝視"]],[8,"grin","v",["露齒一笑"]],[8,"heal","v",["治癒"]],[8,"heel","n",["腳跟"]],[8,"hose","n",["橡皮水管"]],[8,"idol","n",["偶像"]],[8,"imagine","v",["想像"]],[8,"jar","n",["瓶子","罐子","刺耳聲"]],[8,"knit","v",["編織"]],[8,"lag","v",["落後"]],[8,"liar","n",["說謊的人","騙子"]],[8,"medal","n",["獎章"]],[8,"medic","n",["隨軍救護人員"]],[8,"memory","n",["記憶力"]],[8,"messy","adj",["凌亂的","棘手的","麻煩的"]],[8,"nail","n",["指甲","釘子"]],[8,"nail","v",["把…釘住"]],[8,"opinion","n",["意見","主張"]],[8,"pattern","n",["樣式","類型"]],[8,"pattern","v",["模仿","形成圖案"]],[8,"peel","n",["(蔬、果的)外皮"]],[8,"petty","adj",["微不足道的","瑣碎的","心胸狹窄的"]],[8,"pin","n",["大頭針","別針"]],[8,"pin","v",["釘住"]],[8,"plug","n",["插頭","塞子","栓"]],[8,"plug","v",["插插頭","堵住","塞住"]],[8,"protect","v",["保護","防護"]],[8,"receive","v",["收到","接到"]],[8,"regular","adj",["有規則的"]],[8,"report","n",["報告"]],[8,"respect","n",["敬重","尊敬"]],[8,"respect","v",["尊敬","尊重"]],[8,"ripe","adj",["成熟的"]],[8,"salvo","n",["齊射","齊投","齊投彈藥","齊放"]],[8,"screw","n",["螺絲"]],[8,"screw","v",["用螺絲固定"]],[8,"seal","n",["封印","印章","海豹"]],[8,"seal","v",["蓋章","封印","緊閉"]],[8,"siege","n",["圍攻、圍攻戰"]],[8,"sink","n",["洗滌槽","水槽"]],[8,"sink","v",["沉","陷","降低","下垂"]],[8,"slice","n",["片"]],[8,"slice","v",["把…切成薄片"]],[8,"snake","n",["蛇"]],[8,"snake","v",["蜿蜒而流"]],[8,"spear","n",["矛","魚叉"]],[8,"spear","v",["刺"]],[8,"stab","v",["刺"]],[8,"steak","n",["牛排"]],[8,"sweat","n",["汗水","辛勞"]],[8,"sweat","v",["流汗"]],[8,"sweep","n",["清掃","範圍"]],[8,"sweep","v",["(風雨)襲擊","打掃"]],[8,"tidy","adj",["整齊的"]],[8,"trait","n",["特徵"]],[8,"truce","n",["停戰"]],[8,"valve","n",["閥門","活門"]],[8,"valve","v",["用閥門控制","調節"]],[8,"warn","v",["警告","告誡"]],[8,"whip","v",["攪拌(蛋奶油)","鞭打"]],[8,"wipe","n",["擦拭","抹布"]],[8,"wipe","v",["擦拭"]],[8,"yell","v",["吼叫"]]];
+const ADV=[[1,"back","adv",["向後地"]],[1,"first","adv",["首先"]],[1,"great","adv",["非常"]],[1,"least","adv",["最少地","最不"]]];
+const bank=RAW.map(([unit,word,pos,meanings],id)=>({id,unit,word,pos,meanings}));
+const extras=ADV.map(([unit,word,pos,meanings],i)=>({id:-(i+1),unit,word,pos,meanings}));
+const allEntries=[...bank,...extras];
+const $=id=>document.getElementById(id);
+const letters='ABCD';
+function shuffle(arr){const a=arr.slice();for(let i=a.length-1;i>0;i--){const j=Math.floor(Math.random()*(i+1));[a[i],a[j]]=[a[j],a[i]];}return a;}
+function pick(arr){return arr[Math.floor(Math.random()*arr.length)];}
+function el(tag,cls,text){const n=document.createElement(tag);if(cls)n.className=cls;if(text!==undefined)n.textContent=text;return n;}
+function norm(s){return s.normalize('NFKC').replace(/\([^)]*\)/g,'').replace(/[\s…\.、。，；;！!？?]/g,'').trim();}
+const wordEntries=new Map();
+for(const row of allEntries){if(!wordEntries.has(row.word))wordEntries.set(row.word,[]);wordEntries.get(row.word).push(row);}
+const norms=new Map([...wordEntries].map(([word,rows])=>[word,rows.flatMap(r=>r.meanings.map(norm))]));
+// Keep close alternatives out of the same question even where textbook
+// translations are worded differently.
+const nearGroups=[
+ 'honor respect fame','grant award admit receive','peace calm calm down ease',
+ 'dim faint','neat tidy trim','nail pin screw bolt','dig dug','spear stab',
+ 'clue cue hint advice','grab grip','leap skip','trust rely','deny refuse',
+ 'seal plug','back up support','bring about result in','expect look forward to',
+ 'steal grab bag','burn steam','guard protect','heal treat','bag earn award receive',
+ 'front rear outer inner','effort sweat','knowledge information','trait character',
+ 'waste drain','sauce seal','sweep wipe','pace ride','staff clerk','enemy','crew squad staff corps fleet',
+ 'cord pipe hose','rank gear','draft report','label brand seal','aim topic',
+ 'rent hire loan','fit complete','wound heal','lie liar','flood drain fill',
+ 'sweat steam','pipe pump','peace truce','empty bare','neat petty','blunt keen',
+ 'bent bend','roll lap','tear slice','steak grill','print pattern','miss lag',
+ 'raw ripe','load gear','rid peel','seek aim','limit zone','raid siege','argue fight',
+ 'warn alert','steal sin','fault blame','screw valve','rush bolt','flash bolt',
+ 'plain raw','pet honor','dug dig','drove load','touch pet','effort skill',
+ 'screw nail pin','seal stamp','jar bottle','skip miss','front positive','fire shoot'
+].map(s=>s.split(' '));
+// Phrasal words must be represented whole, not split at spaces.
+const explicitPairs=[['calm','calm down'],['back up','support'],['result in','bring about'],['expect','look forward to'],['hint','keep an eye on'],['take place','result in'],['come up with','make up'],['take off','exit'],['go straight ahead','aim'],['take part in','enter']];
+function near(a,b){return nearGroups.some(g=>g.includes(a)&&g.includes(b))||explicitPairs.some(g=>g.includes(a)&&g.includes(b));}
+function overlap(a,b){
+ if(!a||!b)return false;
+ return a===b||(Math.min(a.length,b.length)>=2&&(a.includes(b)||b.includes(a)));
+}
+function conflict(a,b){
+ if(a===b||near(a,b))return true;
+ return norms.get(a).some(x=>norms.get(b).some(y=>overlap(x,y)));
+}
+function makeQuestion(entry,forceDirection,forceMeaning){
+ const en=forceDirection===undefined?Math.random()<.5:forceDirection;
+ const meaning=forceMeaning===undefined?pick(entry.meanings):forceMeaning;
+ const candidates=shuffle(allEntries.filter(r=>r.pos===entry.pos&&!conflict(entry.word,r.word)));
+ const distractors=[],usedWords=new Set([entry.word]),usedTexts=new Set([norm(en?meaning:entry.word)]);
+ for(const r of candidates){
+  if(usedWords.has(r.word))continue;
+  const choices=en?r.meanings.filter(m=>!usedTexts.has(norm(m))&&![...usedTexts].some(t=>overlap(t,norm(m)) )):[r.word].filter(w=>!usedTexts.has(norm(w)));
+  if(!choices.length)continue;
+  const text=pick(choices);usedWords.add(r.word);usedTexts.add(norm(text));distractors.push({text,entry:r});
+  if(distractors.length===3)break;
+ }
+ if(distractors.length!==3)throw new Error('Not enough distractors: '+entry.word);
+ const options=shuffle([{text:en?meaning:entry.word,entry},...distractors]);
+ return {entry,en,meaning,prompt:en?entry.word:meaning,options,correct:options.findIndex(x=>x.entry.id===entry.id),selected:null};
+}
+let round=[],index=0,wrong=[],mode='end',isRetry=false,showAll=false,bankBack='setup',stageName='setup';
+function stage(name,scroll=true){stageName=name;for(const id of ['setup','quiz','result','bankView'])$(id).hidden=id!==name;if(scroll)window.scrollTo(0,0);}
+const groupControls=[];
+for(const unit of [5,6,7,8]){
+ const label=el('label','group');const input=el('input');input.type='checkbox';input.checked=true;input.value=unit;groupControls.push(input);
+ const span=el('span','','UNIT '+unit);span.append(el('small','',bank.filter(r=>r.unit===unit).length+' 題'));label.append(input,span);$('groups').append(label);
+ input.addEventListener('change',updateAvailable);
+}
+function pool(){const chosen=new Set(groupControls.filter(x=>x.checked).map(x=>Number(x.value)));return bank.filter(r=>chosen.has(r.unit));}
+function updateAvailable(){const n=pool().length;$('available').textContent='可抽選 '+n+' 題';$('count').max=String(n);if(Number($('count').value)>n)$('count').value=String(n);if(n&&Number($('count').value)<1)$('count').value='1';$('start').disabled=!n;$('all').disabled=!n;$('setupError').textContent=n?'':'至少選擇一個單元。';}
+$('all').addEventListener('click',()=>{$('count').value=String(pool().length);$('setupError').textContent='';});
+$('start').addEventListener('click',()=>{
+ const p=pool(),n=Number($('count').value);
+ if(!Number.isInteger(n)||n<1||n>p.length){$('setupError').textContent='請輸入 1～'+p.length+' 的整數題數。';return;}
+ $('setupError').textContent='';mode=document.querySelector('input[name=mode]:checked').value;makeRound(shuffle(p).slice(0,n),false);
+});
+function makeRound(entries,retry){
+ round=shuffle(entries).map(r=>makeQuestion(r));index=0;isRetry=retry;wrong=[];showAll=false;stage('quiz');renderQuestion();renderMap();
+}
+function selectedCount(){return round.filter(q=>q.selected!==null).length;}
+function renderQuestion(){
+ const q=round[index],answered=q.selected!==null,revealed=mode==='instant'&&answered;
+ $('roundLabel').textContent=(isRetry?'錯題複習':'單字練習')+' · '+(mode==='instant'?'逐題對答案':'完成後對答案');
+ $('progressLabel').textContent=selectedCount()+' / '+round.length+' 已答';
+ const pct=Math.round(selectedCount()/round.length*100);$('progressBar').style.width=pct+'%';$('progress').setAttribute('aria-valuenow',pct);
+ $('questionMeta').textContent='第 '+(index+1)+' / '+round.length+' 題 · UNIT '+q.entry.unit+' · '+(q.en?'英翻中':'中翻英');
+ $('questionText').textContent=q.prompt;$('questionText').lang=q.en?'en':'zh-Hant';$('options').replaceChildren();
+ q.options.forEach((option,i)=>{
+  const button=el('button','option');button.type='button';button.setAttribute('aria-pressed',String(q.selected===i));button.disabled=revealed;
+  if(q.selected===i)button.classList.add('selected');
+  if(revealed&&i===q.correct)button.classList.add('correct-choice');
+  if(revealed&&q.selected===i&&i!==q.correct)button.classList.add('selected-wrong');
+  const letter=el('span','letter',letters[i]);const label=el('span','label-text',option.text);label.lang=q.en?'zh-Hant':'en';button.append(letter,label);
+  button.addEventListener('click',()=>{if(mode==='instant'&&q.selected!==null)return;q.selected=i;renderQuestion();renderMap();if(mode==='end')$('options').children[i].focus({preventScroll:true});});
+  $('options').append(button);
+ });
+ const fb=$('feedback');fb.hidden=!revealed;fb.replaceChildren();fb.className='feedback';
+ if(revealed){const correct=q.selected===q.correct;if(!correct)fb.classList.add('bad');fb.append(el('strong','',correct?'答對了！':'答錯了。正確答案：'+letters[q.correct]+'. '+q.options[q.correct].text),el('p','',q.entry.word+'：'+q.entry.meanings.join('；')));}
+ $('prev').disabled=index===0;
+ $('next').textContent=index===round.length-1?'交卷計分':'下一題';
+ $('quizError').textContent='';
+}
+function renderMap(){
+ $('map').replaceChildren();round.forEach((q,i)=>{
+  const b=el('button','qnum',String(i+1));b.type='button';if(q.selected!==null)b.classList.add('done');
+  if(mode==='instant'&&q.selected!==null)b.classList.add(q.selected===q.correct?'mark-good':'mark-wrong');
+  if(i===index){b.classList.add('active');b.setAttribute('aria-current','step');}
+  b.setAttribute('aria-label','第 '+(i+1)+' 題，'+(q.selected===null?'未答':'已答'));
+  b.addEventListener('click',()=>go(i));$('map').append(b);
+ });
+}
+function go(i){if(i<0||i>=round.length)return;index=i;renderQuestion();renderMap();window.scrollTo(0,0);$('questionText').focus({preventScroll:true});}
+$('prev').addEventListener('click',()=>go(index-1));
+$('next').addEventListener('click',()=>index===round.length-1?submit():go(index+1));
+$('submit').addEventListener('click',submit);
+function submit(){
+ const unanswered=round.length-selectedCount();
+ if(unanswered&&!window.confirm('還有 '+unanswered+' 題未作答，確定交卷？'))return;
+ wrong=round.filter(q=>q.selected!==q.correct).map(q=>q.entry);
+ const correct=round.length-wrong.length;
+ $('score').textContent=Math.round(correct/round.length*100);$('correctCount').textContent=correct;$('wrongCount').textContent=wrong.length;
+ $('resultSubtitle').textContent=(isRetry?'錯題複習':'單字練習')+' · 共 '+round.length+' 題'+(unanswered?' · 未答 '+unanswered+' 題':'');
+ $('complete').hidden=wrong.length!==0;$('retry').hidden=wrong.length===0;showAll=false;$('showAll').textContent='顯示全部解析';stage('result');renderReview();
+}
+function renderReview(){
+ $('reviewTitle').textContent=showAll?'全部解析':'錯題解析';$('reviews').replaceChildren();
+ round.forEach((q,i)=>{
+  const correct=q.selected===q.correct;if(correct&&!showAll)return;
+  const card=el('article','answer-card'+(correct?' correct':''));
+  card.append(el('div','question-meta','第 '+(i+1)+' 題 · UNIT '+q.entry.unit+' · '+(q.en?'英翻中':'中翻英')),el('h3','',q.prompt),el('p',correct?'good':'bad','你的答案：'+(q.selected===null?'未答':letters[q.selected]+'. '+q.options[q.selected].text)),el('p','good','正確答案：'+letters[q.correct]+'. '+q.options[q.correct].text),el('p','','完整字義：'+q.entry.word+' — '+q.entry.meanings.join('；')));
+  const list=el('ol','review-options');q.options.forEach((o,j)=>{list.append(el('li',j===q.correct?'correct-choice':j===q.selected?'selected-wrong':'',letters[j]+'. '+o.text+'｜'+(q.en?o.entry.word:o.entry.meanings.join('；'))));});card.append(list);$('reviews').append(card);
+ });
+ if(!$('reviews').children.length)$('reviews').append(el('p','muted','沒有錯題。'));
+}
+$('retry').addEventListener('click',()=>{if(wrong.length)makeRound(wrong.slice(),true);});
+$('newQuiz').addEventListener('click',()=>stage('setup'));
+$('quit').addEventListener('click',()=>{if(!selectedCount()||window.confirm('返回設定將清除本輪作答，確定返回？'))stage('setup');});
+$('showAll').addEventListener('click',()=>{showAll=!showAll;$('showAll').textContent=showAll?'只顯示錯題':'顯示全部解析';renderReview();});
+function renderBank(){
+ const keyword=$('bankSearch').value.trim().toLowerCase(),unit=$('bankFilter').value;
+ const rows=bank.filter(r=>(unit==='all'||String(r.unit)===unit)&&(!keyword||[r.word,...r.meanings].join(' ').toLowerCase().includes(keyword)));
+ $('bankCount').textContent='顯示 '+rows.length+' / '+bank.length+' 筆';
+ const fragment=document.createDocumentFragment();let seen=0;
+ for(const r of rows){if(r.unit!==seen){seen=r.unit;fragment.append(el('h2','bank-section-heading','UNIT '+seen));}
+  const row=el('div','bank-list-row');const left=el('div');left.append(el('strong','',r.word),el('small','',r.pos));row.append(left,el('div','',r.meanings.join('；')));fragment.append(row);
+ }$('bankList').replaceChildren(fragment);
+}
+function openBank(from){bankBack=from;stage('bankView');renderBank();}
+$('openBank').addEventListener('click',()=>openBank('setup'));$('resultBank').addEventListener('click',()=>openBank('result'));
+$('closeBank').addEventListener('click',()=>stage(bankBack));$('bankSearch').addEventListener('input',renderBank);$('bankFilter').addEventListener('change',renderBank);
+updateAvailable();
+// This is a convenience PIN gate for a static page, not server authentication.
+$('unlockForm').addEventListener('submit',async e=>{
+ e.preventDefault();const value=$('pin').value;$('unlock').disabled=true;
+ try{
+  const digest=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(value))),x=>x.toString(16).padStart(2,'0')).join('');
+  if(digest!=='b22d79c06531cfaeb5a3416affef2ebc8ca1cbb767ec441104c3dd388b09b313'){$('gateError').textContent='密碼錯誤，請重新輸入。';$('pin').value='';$('pin').focus();return;}
+  $('pin').value='';$('gateError').textContent='';$('gate').hidden=true;$('app').hidden=false;stage('setup');
+ }catch(err){$('gateError').textContent='無法驗證密碼，請透過 HTTPS 網頁開啟。';}
+ finally{$('unlock').disabled=false;}
+});
+
+</script>
+</body>
+</html>
